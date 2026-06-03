@@ -1,0 +1,59 @@
+main{
+  background-color: #f5ffff;
+  color: #2B7A78;
+  font-size: 20px;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 5px;
+  line-height: 40px;
+  border-width:3px; border-style:solid; border-color:orange;
+}
+
+p{
+  font-size: 17px;
+}
+
+body{
+  font-family: 'Source Sans Pro';
+  background-image: url( "stripe.svg" );
+}
+
+h1 {
+  color: #2B7A78;
+  font-size: 36px;
+  text-align: left;
+}
+
+img {
+  box-shadow: 0 0 7px #2B7A78;
+  border-radius: 10px;
+}
+.hovpic{
+  transition: all 150ms;
+}
+.hovpic:hover{
+  transform: scale(1.1);
+}
+
+button {
+  background-image: linear-gradient(-180deg, #41b3a3, #33C4B1);
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 2px 4px;
+  color: #FFFFFF;
+  height: 44px;
+  line-height: 44px;
+  outline: 0;
+  text-align: center;
+  vertical-align: top;
+  width: auto;
+  border: 0;
+
+}
+
+button:hover {
+  background: #ffa600;
+}
+
+button[disabled=disabled], button:disabled {
+  opacity:0.5;
+}

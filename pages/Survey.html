@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Survey</title>
+    <link rel="stylesheet" href="CSS/default.css">
+    <link href='https://fonts.googleapis.com/css?family=Source Sans Pro' rel='stylesheet'>
+    <style>
+      main{
+        padding:15px;
+      }  
+    </style>
+    <script>
+      function validateForm() {
+        var checkboxes = document.querySelectorAll('input[type=checkbox]:checked');
+        if (checkboxes.length < 1) {
+          alert("Please select at least one option for the checkbox.");
+          return false;
+        }
+        return true;
+      }
+
+      function submitForm(event) {
+        event.preventDefault(); // prevent form submission
+        if (validateForm()) {
+          alert("Thank you for submitting the survey!");
+          window.location.href = "home.html";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <form action="#" method="post" onsubmit="submitForm(event)">
+      <h1>5** English Academy Website Effectiveness Survey</h1>
+      <main>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" required>
+        <br><hr>
+        <label for="Grade">Current Form:</label>
+        <select id="Grade" name="Grade" required>
+          <option value="">Select level</option>
+          <option value="s1">S1</option>
+          <option value="s2">S2</option>
+          <option value="s3">S3</option>
+          <option value="s4">S4</option>
+          <option value="s5">S5</option>
+          <option value="s6">S6</option>
+        </select>
+        <br><br>
+        <label for="website_rating">How would you rate the effectiveness of the website?</label>
+        <br>
+        <input type="radio" id="website_rating_1" name="website_rating" value="1" required>
+        <label for="website_rating_1">1</label>
+        <input type="radio" id="website_rating_2" name="website_rating" value="2">
+        <label for="website_rating_2">2</label>
+        <input type="radio" id="website_rating_3" name="website_rating" value="3">
+        <label for="website_rating_3">3</label>
+        <input type="radio" id="website_rating_4" name="website_rating" value="4">
+        <label for="website_rating_4">4</label>
+        <input type="radio" id="website_rating_5" name="website_rating" value="5">
+        <label for="website_rating_5">5</label>
+        <br><br>
+
+        <label for="checkbox">Which of the webpages did you find most helpful? (You can choose more than one option)</label>
+        <br>
+
+        <input type="checkbox" id="checkbox_1" name="checkbox" value="Grammar">
+        <label for="checkbox_1">Grammar</label><br>
+        <input type="checkbox" id="checkbox_2" name="checkbox" value="Videos">
+        <label for="checkbox_2">Videos</label><br>
+        <input type="checkbox" id="checkbox_3" name="checkbox" value="Concepts">
+        <label for="checkbox_3">Concepts</label><br>
+        <input type="checkbox" id="checkbox_4" name="checkbox" value="HKDSE">
+        <label for="checkbox_4">HKDSE</label><br>
+        <input type="checkbox" id="checkbox_5" name="checkbox" value="Dictionaries">
+        <label for="checkbox_5">Dictionaries</label><br>
+        <input type="checkbox" id="checkbox_6" name="checkbox" value="Test Yourself">
+        <label for="checkbox_6">Test Yourself</label><br><br>
+
+        <label for="favorite_feature">What is your favorite feature of the website?</label>
+        <br>
+        <input type="text" id="favorite_feature" name="favorite_feature" required>
+        <br><br>
+        <label for="improvement_suggestion">How do you think the website could be improved? (Not Required)</label>
+        <br>
+        <textarea id="improvement_suggestion" name="improvement_suggestion"></textarea>
+        <br>
+        <button type="submit">Submit</button>
+      </main>
+    </form>
+  </body>
+</html>

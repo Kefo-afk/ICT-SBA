@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Map</title>
+    <link rel="stylesheet" href="CSS/default.css">
+    <link href='https://fonts.googleapis.com/css?family=Source Sans Pro' rel='stylesheet'>
+    <script>
+  function Scrolldown() {
+    // scroll to center
+    window.scrollTo(110, 150);
+}
+//start on load
+window.onload = Scrolldown;
+</script>
+    <style>
+      html{
+        scroll-behavior: smooth;
+      }
+      body {
+        display: block;
+        justify-content: center;
+        align-items: center;
+      }
+      img{
+          box-shadow: none;
+          padding-bottom: 120px;
+      }
+
+      /*area {
+          outline: 2px solid red; 
+          opacity: 0.5;
+      }
+    </style>
+  </head>
+  <body>
+<img src="images/Map.svg" usemap="#map" id="img">
+  <map name="map">
+  <area target="MapEx" href="MapEx.html#1" coords="414,543,572,525,573,642,412,643" shape="poly" onclick="window.scrollBy(0, 500);">
+  <area target="MapEx" href="MapEx.html#2" coords="491,412,71" shape="circle">
+  <area target="MapEx" href="MapEx.html#3" coords="379,471,221,353" shape="rect">
+  <area target="MapEx" href="MapEx.html#4" coords="411,181,571,300" shape="rect">
+  <area target="MapEx" href="MapEx.html#5" coords="605,353,763,471" shape="rect">
+  <area target="MapEx" href="MapEx.html#6" coords="177,23,322,93" shape="rect">
+  <area target="MapEx" href="MapEx.html#7" coords="483,95,345,24" shape="rect">
+  <area target="MapEx" href="MapEx.html#8" coords="642,96,505,24" shape="rect">
+  <area target="MapEx" href="MapEx.html#9" coords="666,25,798,92" shape="rect">
+  <area target="MapEx" href="MapEx.html#10" coords="28,267,177,341" shape="rect">
+  <area target="MapEx" href="MapEx.html#11" coords="25,347,175,421" shape="rect">
+  <area target="MapEx" href="MapEx.html#12" coords="26,427,175,499" shape="rect">
+  <area target="MapEx" href="MapEx.html#13" coords="24,508,174,581" shape="rect">
+  <area target="MapEx" href="MapEx.html#14" coords="810,268,956,338" shape="rect">
+  <area target="MapEx" href="MapEx.html#15" coords="810,346,956,420" shape="rect">
+  <area target="MapEx" href="MapEx.html#16" coords="809,429,957,499" shape="rect">
+  <area target="MapEx" href="MapEx.html#17" coords="808,505,961,581" shape="rect">
+
+   <area target="_blank" href="Concepts.html" coords="334,709,396,684,590,684,652,709,588,733,397,733" shape="poly">
+</map>
+  </body>
+</html>

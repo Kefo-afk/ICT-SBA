@@ -1,0 +1,55 @@
+body{
+  background-color: #ffa600;
+  background-image: linear-gradient(to right, darkorange, #ffa600, rgba(255,255,255,0.8));
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+a{
+  color: white;
+  font-size: 25px;
+  font-family: Times New Roman, serif;
+}
+
+.main, .sub {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main a {
+  display: block;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.sub a {
+  font-size:17px;
+  padding-left: 20px;
+}
+
+.main a:hover {
+    background-color: darkorange;
+}
+
+.main li:hover .sub {
+  display: block;
+  max-height: 200px;
+}
+
+.sub {
+  overflow: hidden;
+  max-height: 0;
+  -webkit-transition: all 0.4s ease-out;
+}

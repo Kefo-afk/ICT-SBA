@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="CSS/default.css">
+    <link href='https://fonts.googleapis.com/css?family=Source Sans Pro' rel='stylesheet'>
+    <script type="text/javascript">
+        function submitForm(event) {
+        event.preventDefault(); // prevent form submission
+
+        function validateForm() {
+        //Nothing to validate here.
+        return true;
+      }
+
+        if (validateForm()) {
+          alert("Welcome, you have successfully created a new account.");
+          window.location.href = "home.html";
+          top.frames['index'].location.href = '../indexlogin.html';
+        }
+      }
+    </script>
+    <style>
+
+      body {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 95vh;
+      }
+
+      form {
+          width: 30%;
+          margin: auto;
+      }    
+      input[type="text"], input[type="password"] {
+          padding: 12px 20px;
+          margin: 8px 0;
+          display: block;
+          width: 90%;
+          margin: 0 auto;
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          box-sizing: border-box;
+      }
+      label {
+          padding: 12px 20px;
+      }
+      input[type="submit"] {
+          background-image: linear-gradient(-180deg, #41b3a3, #33C4B1);
+          border-radius: 10px;
+          box-shadow: rgba(0, 0, 0, 0.1) 0 2px 4px;
+          color: #FFFFFF;
+          height: 44px;
+          width: 90%;
+          margin: 0 auto;
+          border: 0;
+          outline: 0;
+          cursor: pointer;
+          display:block;
+      }
+
+input[type="submit"]:hover {
+  background: #ffa600;
+}
+</style>
+  </head>
+  <body>
+    <form action="home.html" method="post" onsubmit="submitForm(event)">
+        <main>
+            <h2 style="text-align: center;">Sign Up</h2>
+            <label for="username">Username</label><br>
+            <input type="text" id="username" name="username" required><br>
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" required><br>
+            <input type="submit" value="Sign Up"><br>
+        </main>
+    </form>
+</body>
+</html>
